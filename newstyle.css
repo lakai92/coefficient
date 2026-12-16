@@ -227,7 +227,9 @@
     display: none !important;
 }
 
-
+.temporary-ban__support {
+    display: none !important;
+}
 
 
 
